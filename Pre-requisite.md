@@ -1,0 +1,1 @@
+**Webpage_To_PDF_Converter** requires not **plugins** or **Pre-requisite** for it to function as all what is needed is to embed the JavaScript converter button on your projects or HTML files which you will love for one to convert to .PDF file and access offline or share with others without loosing quality of materials or contents.     
