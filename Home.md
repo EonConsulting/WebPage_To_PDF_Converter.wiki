@@ -1,3 +1,3 @@
-![save](https://www.google.co.za/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwii-MmUrsnRAhWBPRQKHZlNC9UQjRwIBw&url=https%3A%2F%2Fwww.iconfinder.com%2Ficons%2F81197%2Fmb_rec_video_icon&psig=AFQjCNH3p950WclQqKh2QirCgztI_SWh9g&ust=1484748659997368)**Saving or Printing  Webpage to .PDF File**
+**Saving or Printing  Webpage to .PDF File**
 
 If you need to save a web page to view later while you're offline, or want to have a copy of it that you can easily share with others or send to a printer, converting it to a PDF file can make things much easier. **WebPage_To_PDF_Converter** offers the most comprehensive web page capturing options.
