@@ -1,3 +1,3 @@
 **How does webpage to PDF converter work?**
 
-A web browser on our server will try to open the URL you submitted just by clicking the **Save Page** button, then it prints web page content to a PDF file when web page is loaded completely. This makes PDF file look exactly like the webpage looks in web browser. All text, images and links will be kept in PDF file.
+A web browser on our server will try to open the URL you submitted just by clicking the **Save Page button**, then  prints out the web page content to a PDF file when the webpage is loaded completely. This makes a PDF file look exactly like how the webpage looks in a web browser. All text, images and links will be kept in PDF file and then a designation is selected to save the PDF file on your local machine and also if it should be printed using a connected printer.
