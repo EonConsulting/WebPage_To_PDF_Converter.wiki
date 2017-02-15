@@ -9,3 +9,6 @@ In addition to PDF, it also supports converting HTML into JPEG, PNG, BMP, GIF, o
 **Advanced settings:** 
 
 Both types of conversion support advanced features like defining the webpage's width and height. PDF conversion also lets you configure paper size, orientation, and document margins.
+
+**Bottom Line**
+If you're looking for a quick way to save a website for offline viewing, you can give Webpage to PDF Converter a go. While it cannot intelligently name the PDF or image files for you, it is still a nifty one-click solution.
