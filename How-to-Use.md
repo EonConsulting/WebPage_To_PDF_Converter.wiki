@@ -1,4 +1,4 @@
-**How To Instruction **
+**Instruction **
 
 Go to the web page.
 
